@@ -1,7 +1,6 @@
 node_modules/
-dist/
-backend/data/
-backend/uploads/*
-!backend/uploads/.gitkeep
+data/
+uploads/*
+!uploads/.gitkeep
 .env
 *.log
